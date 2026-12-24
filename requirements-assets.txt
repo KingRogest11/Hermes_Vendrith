@@ -1,0 +1,6 @@
+# Local asset production, validation, regression tests, metadata, and license hygiene
+Pillow==13.0.0
+numpy==2.5.5
+pytest==9.2.0
+jsonschema==4.26.0
+reuse==6.3.0

@@ -1,0 +1,5 @@
+# TEMPLATE ONLY — replace with real sha256sum output.
+# Do not treat this file as a valid checksum manifest.
+# Generate after masters and package evidence are finalized.
+# Example command (Linux): find . -type f ! -path './integrity/SHA256SUMS.txt' -print0 | sort -z | xargs -0 sha256sum
+# Then independently verify the manifest and archive contents.
